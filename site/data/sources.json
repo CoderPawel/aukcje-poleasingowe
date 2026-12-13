@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-12T05:52:54.579Z",
+  "generatedAt": "2026-12-13T00:08:47.768Z",
   "sources": [
     {
       "id": "arval",
       "name": "Arval AutoSelect",
       "url": "https://autoselect.arval.pl/",
       "ok": true,
-      "count": 306,
+      "count": 297,
       "stale": false,
       "error": null,
-      "durationMs": 1573,
-      "lastRun": "2026-12-12T05:52:54.579Z",
-      "lastSuccess": "2026-12-12T05:52:54.579Z",
+      "durationMs": 1166,
+      "lastRun": "2026-12-13T00:08:47.768Z",
+      "lastSuccess": "2026-12-13T00:08:47.768Z",
       "note": null
     },
     {
@@ -19,12 +19,12 @@
       "name": "Automarket",
       "url": "https://automarket.pl/samochody-poleasingowe",
       "ok": true,
-      "count": 5912,
+      "count": 5911,
       "stale": false,
       "error": null,
-      "durationMs": 64817,
-      "lastRun": "2026-12-12T05:52:54.579Z",
-      "lastSuccess": "2026-12-12T05:52:54.579Z",
+      "durationMs": 69911,
+      "lastRun": "2026-12-13T00:08:47.768Z",
+      "lastSuccess": "2026-12-13T00:08:47.768Z",
       "note": "Samochody poleasingowe PKO Leasing (z gwarancją) – sprzedaż po stałej cenie."
     },
     {
@@ -35,9 +35,9 @@
       "count": 331,
       "stale": false,
       "error": null,
-      "durationMs": 12917,
-      "lastRun": "2026-12-12T05:52:54.579Z",
-      "lastSuccess": "2026-12-12T05:52:54.579Z",
+      "durationMs": 10519,
+      "lastRun": "2026-12-13T00:08:47.768Z",
+      "lastSuccess": "2026-12-13T00:08:47.768Z",
       "note": null
     },
     {
@@ -48,9 +48,9 @@
       "count": 212,
       "stale": false,
       "error": null,
-      "durationMs": 4280,
-      "lastRun": "2026-12-12T05:52:54.579Z",
-      "lastSuccess": "2026-12-12T05:52:54.579Z",
+      "durationMs": 5684,
+      "lastRun": "2026-12-13T00:08:47.768Z",
+      "lastSuccess": "2026-12-13T00:08:47.768Z",
       "note": null
     },
     {
@@ -61,9 +61,9 @@
       "count": 287,
       "stale": false,
       "error": null,
-      "durationMs": 22591,
-      "lastRun": "2026-12-12T05:52:54.579Z",
-      "lastSuccess": "2026-12-12T05:52:54.579Z",
+      "durationMs": 22523,
+      "lastRun": "2026-12-13T00:08:47.768Z",
+      "lastSuccess": "2026-12-13T00:08:47.768Z",
       "note": "Sklep poleasingowe.carefleet.pl odpowiadał 503 („Trwają prace serwisowe”) podczas tworzenia scrapera – jego parser oparto na archiwalnych kopiach strony. Aukcje Carefleet są dodatkowo pobierane z aukcje.efl.com.pl."
     },
     {
@@ -74,9 +74,9 @@
       "count": 29,
       "stale": false,
       "error": null,
-      "durationMs": 24957,
-      "lastRun": "2026-12-12T05:52:54.579Z",
-      "lastSuccess": "2026-12-12T05:52:54.579Z",
+      "durationMs": 20302,
+      "lastRun": "2026-12-13T00:08:47.768Z",
+      "lastSuccess": "2026-12-13T00:08:47.768Z",
       "note": null
     },
     {
@@ -87,9 +87,9 @@
       "count": 92,
       "stale": false,
       "error": null,
-      "durationMs": 32888,
-      "lastRun": "2026-12-12T05:52:54.579Z",
-      "lastSuccess": "2026-12-12T05:52:54.579Z",
+      "durationMs": 35504,
+      "lastRun": "2026-12-13T00:08:47.768Z",
+      "lastSuccess": "2026-12-13T00:08:47.768Z",
       "note": null
     },
     {
@@ -100,9 +100,9 @@
       "count": 763,
       "stale": false,
       "error": null,
-      "durationMs": 17807,
-      "lastRun": "2026-12-12T05:52:54.579Z",
-      "lastSuccess": "2026-12-12T05:52:54.579Z",
+      "durationMs": 17988,
+      "lastRun": "2026-12-13T00:08:47.768Z",
+      "lastSuccess": "2026-12-13T00:08:47.768Z",
       "note": "Licytacje urzędów skarbowych (Ministerstwo Finansów)"
     },
     {
@@ -113,9 +113,9 @@
       "count": 219,
       "stale": false,
       "error": null,
-      "durationMs": 12917,
-      "lastRun": "2026-12-12T05:52:54.579Z",
-      "lastSuccess": "2026-12-12T05:52:54.579Z",
+      "durationMs": 12612,
+      "lastRun": "2026-12-13T00:08:47.768Z",
+      "lastSuccess": "2026-12-13T00:08:47.768Z",
       "note": null
     },
     {
@@ -126,9 +126,9 @@
       "count": 0,
       "stale": false,
       "error": null,
-      "durationMs": 2379,
-      "lastRun": "2026-12-12T05:52:54.579Z",
-      "lastSuccess": "2026-12-12T05:52:54.579Z",
+      "durationMs": 2332,
+      "lastRun": "2026-12-13T00:08:47.768Z",
+      "lastSuccess": "2026-12-13T00:08:47.768Z",
       "note": "FmLeasing.pl to portal o leasingu z tablicą ogłoszeń poleasingowych (nie prowadzi własnych aukcji). W ostatnim sprawdzeniu baza ogłoszeń była pusta – pozostała część sekcji „Poleasingowe” to linki do stron firm leasingowych."
     },
     {
@@ -139,9 +139,9 @@
       "count": 135,
       "stale": false,
       "error": null,
-      "durationMs": 53892,
-      "lastRun": "2026-12-12T05:52:54.579Z",
-      "lastSuccess": "2026-12-12T05:52:54.579Z",
+      "durationMs": 52718,
+      "lastRun": "2026-12-13T00:08:47.768Z",
+      "lastSuccess": "2026-12-13T00:08:47.768Z",
       "note": "Serwer nie wysyła certyfikatu pośredniego TLS – scraper dociąga go automatycznie (AIA). Data zakończenia wyliczana z licznika „Do końca” (dokładność do minuty)."
     },
     {
@@ -152,9 +152,9 @@
       "count": 783,
       "stale": false,
       "error": null,
-      "durationMs": 11348,
-      "lastRun": "2026-12-12T05:52:54.579Z",
-      "lastSuccess": "2026-12-12T05:52:54.579Z",
+      "durationMs": 11204,
+      "lastRun": "2026-12-13T00:08:47.768Z",
+      "lastSuccess": "2026-12-13T00:08:47.768Z",
       "note": "Sprzedaż po stałej cenie (brutto) – samochody poleasingowe mLeasing."
     },
     {
@@ -165,22 +165,22 @@
       "count": 541,
       "stale": false,
       "error": null,
-      "durationMs": 7317,
-      "lastRun": "2026-12-12T05:52:54.579Z",
-      "lastSuccess": "2026-12-12T05:52:54.579Z",
+      "durationMs": 9865,
+      "lastRun": "2026-12-13T00:08:47.768Z",
+      "lastSuccess": "2026-12-13T00:08:47.768Z",
       "note": null
     },
     {
       "id": "pkoleasing",
       "name": "PKO Leasing Aukcje",
       "url": "https://aukcje.pkoleasing.pl/",
-      "ok": false,
-      "count": 120,
-      "stale": true,
-      "error": "HTTP 503 https://aukcje.pkoleasing.pl/pl/auctions/list/pub/all/vehicles/ecr_cartypess?page=1",
-      "durationMs": 12841,
-      "lastRun": "2026-12-12T05:52:54.579Z",
-      "lastSuccess": "2026-12-11T10:15:23.357Z",
+      "ok": true,
+      "count": 119,
+      "stale": false,
+      "error": null,
+      "durationMs": 4713,
+      "lastRun": "2026-12-13T00:08:47.768Z",
+      "lastSuccess": "2026-12-13T00:08:47.768Z",
       "note": null
     },
     {
@@ -188,12 +188,12 @@
       "name": "Poleasingowe.pl",
       "url": "https://poleasingowe.pl/",
       "ok": true,
-      "count": 927,
+      "count": 934,
       "stale": false,
       "error": null,
-      "durationMs": 30616,
-      "lastRun": "2026-12-12T05:52:54.579Z",
-      "lastSuccess": "2026-12-12T05:52:54.579Z",
+      "durationMs": 42761,
+      "lastRun": "2026-12-13T00:08:47.768Z",
+      "lastSuccess": "2026-12-13T00:08:47.768Z",
       "note": null
     }
   ]
