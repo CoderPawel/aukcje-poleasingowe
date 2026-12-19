@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:10:55.726Z",
+  "generatedAt": "2026-12-19T19:50:21.741Z",
   "sources": [
     {
       "id": "arval",
@@ -9,9 +9,9 @@
       "count": 315,
       "stale": false,
       "error": null,
-      "durationMs": 4319,
-      "lastRun": "2026-12-19T14:10:55.726Z",
-      "lastSuccess": "2026-12-19T14:10:55.726Z",
+      "durationMs": 1822,
+      "lastRun": "2026-12-19T19:50:21.741Z",
+      "lastSuccess": "2026-12-19T19:50:21.741Z",
       "note": null
     },
     {
@@ -22,9 +22,9 @@
       "count": 5974,
       "stale": false,
       "error": null,
-      "durationMs": 61571,
-      "lastRun": "2026-12-19T14:10:55.726Z",
-      "lastSuccess": "2026-12-19T14:10:55.726Z",
+      "durationMs": 61303,
+      "lastRun": "2026-12-19T19:50:21.741Z",
+      "lastSuccess": "2026-12-19T19:50:21.741Z",
       "note": "Samochody poleasingowe PKO Leasing (z gwarancją) – sprzedaż po stałej cenie."
     },
     {
@@ -35,9 +35,9 @@
       "count": 394,
       "stale": false,
       "error": null,
-      "durationMs": 14884,
-      "lastRun": "2026-12-19T14:10:55.726Z",
-      "lastSuccess": "2026-12-19T14:10:55.726Z",
+      "durationMs": 12335,
+      "lastRun": "2026-12-19T19:50:21.741Z",
+      "lastSuccess": "2026-12-19T19:50:21.741Z",
       "note": null
     },
     {
@@ -48,9 +48,9 @@
       "count": 202,
       "stale": false,
       "error": null,
-      "durationMs": 4816,
-      "lastRun": "2026-12-19T14:10:55.726Z",
-      "lastSuccess": "2026-12-19T14:10:55.726Z",
+      "durationMs": 4577,
+      "lastRun": "2026-12-19T19:50:21.741Z",
+      "lastSuccess": "2026-12-19T19:50:21.741Z",
       "note": null
     },
     {
@@ -61,9 +61,9 @@
       "count": 712,
       "stale": false,
       "error": null,
-      "durationMs": 63184,
-      "lastRun": "2026-12-19T14:10:55.726Z",
-      "lastSuccess": "2026-12-19T14:10:55.726Z",
+      "durationMs": 63720,
+      "lastRun": "2026-12-19T19:50:21.741Z",
+      "lastSuccess": "2026-12-19T19:50:21.741Z",
       "note": "Sklep poleasingowe.carefleet.pl odpowiadał 503 („Trwają prace serwisowe”) podczas tworzenia scrapera – jego parser oparto na archiwalnych kopiach strony. Aukcje Carefleet są dodatkowo pobierane z aukcje.efl.com.pl."
     },
     {
@@ -74,9 +74,9 @@
       "count": 33,
       "stale": false,
       "error": null,
-      "durationMs": 27645,
-      "lastRun": "2026-12-19T14:10:55.726Z",
-      "lastSuccess": "2026-12-19T14:10:55.726Z",
+      "durationMs": 20628,
+      "lastRun": "2026-12-19T19:50:21.741Z",
+      "lastSuccess": "2026-12-19T19:50:21.741Z",
       "note": null
     },
     {
@@ -87,9 +87,9 @@
       "count": 100,
       "stale": false,
       "error": null,
-      "durationMs": 36253,
-      "lastRun": "2026-12-19T14:10:55.726Z",
-      "lastSuccess": "2026-12-19T14:10:55.726Z",
+      "durationMs": 35262,
+      "lastRun": "2026-12-19T19:50:21.741Z",
+      "lastSuccess": "2026-12-19T19:50:21.741Z",
       "note": null
     },
     {
@@ -100,9 +100,9 @@
       "count": 683,
       "stale": false,
       "error": null,
-      "durationMs": 15313,
-      "lastRun": "2026-12-19T14:10:55.726Z",
-      "lastSuccess": "2026-12-19T14:10:55.726Z",
+      "durationMs": 15329,
+      "lastRun": "2026-12-19T19:50:21.741Z",
+      "lastSuccess": "2026-12-19T19:50:21.741Z",
       "note": "Licytacje urzędów skarbowych (Ministerstwo Finansów)"
     },
     {
@@ -113,9 +113,9 @@
       "count": 196,
       "stale": false,
       "error": null,
-      "durationMs": 12754,
-      "lastRun": "2026-12-19T14:10:55.726Z",
-      "lastSuccess": "2026-12-19T14:10:55.726Z",
+      "durationMs": 11959,
+      "lastRun": "2026-12-19T19:50:21.741Z",
+      "lastSuccess": "2026-12-19T19:50:21.741Z",
       "note": null
     },
     {
@@ -126,9 +126,9 @@
       "count": 0,
       "stale": false,
       "error": null,
-      "durationMs": 2510,
-      "lastRun": "2026-12-19T14:10:55.726Z",
-      "lastSuccess": "2026-12-19T14:10:55.726Z",
+      "durationMs": 2160,
+      "lastRun": "2026-12-19T19:50:21.741Z",
+      "lastSuccess": "2026-12-19T19:50:21.741Z",
       "note": "FmLeasing.pl to portal o leasingu z tablicą ogłoszeń poleasingowych (nie prowadzi własnych aukcji). W ostatnim sprawdzeniu baza ogłoszeń była pusta – pozostała część sekcji „Poleasingowe” to linki do stron firm leasingowych."
     },
     {
@@ -139,9 +139,9 @@
       "count": 131,
       "stale": false,
       "error": null,
-      "durationMs": 51413,
-      "lastRun": "2026-12-19T14:10:55.726Z",
-      "lastSuccess": "2026-12-19T14:10:55.726Z",
+      "durationMs": 50042,
+      "lastRun": "2026-12-19T19:50:21.741Z",
+      "lastSuccess": "2026-12-19T19:50:21.741Z",
       "note": "Serwer nie wysyła certyfikatu pośredniego TLS – scraper dociąga go automatycznie (AIA). Data zakończenia wyliczana z licznika „Do końca” (dokładność do minuty)."
     },
     {
@@ -152,9 +152,9 @@
       "count": 800,
       "stale": false,
       "error": null,
-      "durationMs": 11183,
-      "lastRun": "2026-12-19T14:10:55.726Z",
-      "lastSuccess": "2026-12-19T14:10:55.726Z",
+      "durationMs": 11032,
+      "lastRun": "2026-12-19T19:50:21.741Z",
+      "lastSuccess": "2026-12-19T19:50:21.741Z",
       "note": "Sprzedaż po stałej cenie (brutto) – samochody poleasingowe mLeasing."
     },
     {
@@ -165,9 +165,9 @@
       "count": 543,
       "stale": false,
       "error": null,
-      "durationMs": 12280,
-      "lastRun": "2026-12-19T14:10:55.726Z",
-      "lastSuccess": "2026-12-19T14:10:55.726Z",
+      "durationMs": 8948,
+      "lastRun": "2026-12-19T19:50:21.741Z",
+      "lastSuccess": "2026-12-19T19:50:21.741Z",
       "note": null
     },
     {
@@ -178,9 +178,9 @@
       "count": 122,
       "stale": false,
       "error": null,
-      "durationMs": 5689,
-      "lastRun": "2026-12-19T14:10:55.726Z",
-      "lastSuccess": "2026-12-19T14:10:55.726Z",
+      "durationMs": 4062,
+      "lastRun": "2026-12-19T19:50:21.741Z",
+      "lastSuccess": "2026-12-19T19:50:21.741Z",
       "note": null
     },
     {
@@ -191,9 +191,9 @@
       "count": 906,
       "stale": false,
       "error": null,
-      "durationMs": 31420,
-      "lastRun": "2026-12-19T14:10:55.726Z",
-      "lastSuccess": "2026-12-19T14:10:55.726Z",
+      "durationMs": 26042,
+      "lastRun": "2026-12-19T19:50:21.741Z",
+      "lastSuccess": "2026-12-19T19:50:21.741Z",
       "note": null
     }
   ]
