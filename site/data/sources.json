@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:15:42.833Z",
+  "generatedAt": "2026-12-25T15:43:50.165Z",
   "sources": [
     {
       "id": "arval",
@@ -9,9 +9,9 @@
       "count": 354,
       "stale": false,
       "error": null,
-      "durationMs": 1594,
-      "lastRun": "2026-12-25T06:15:42.833Z",
-      "lastSuccess": "2026-12-25T06:15:42.833Z",
+      "durationMs": 1551,
+      "lastRun": "2026-12-25T15:43:50.165Z",
+      "lastSuccess": "2026-12-25T15:43:50.165Z",
       "note": null
     },
     {
@@ -22,9 +22,9 @@
       "count": 5915,
       "stale": false,
       "error": null,
-      "durationMs": 53609,
-      "lastRun": "2026-12-25T06:15:42.833Z",
-      "lastSuccess": "2026-12-25T06:15:42.833Z",
+      "durationMs": 55771,
+      "lastRun": "2026-12-25T15:43:50.165Z",
+      "lastSuccess": "2026-12-25T15:43:50.165Z",
       "note": "Samochody poleasingowe PKO Leasing (z gwarancją) – sprzedaż po stałej cenie."
     },
     {
@@ -35,9 +35,9 @@
       "count": 342,
       "stale": false,
       "error": null,
-      "durationMs": 11434,
-      "lastRun": "2026-12-25T06:15:42.833Z",
-      "lastSuccess": "2026-12-25T06:15:42.833Z",
+      "durationMs": 11348,
+      "lastRun": "2026-12-25T15:43:50.165Z",
+      "lastSuccess": "2026-12-25T15:43:50.165Z",
       "note": null
     },
     {
@@ -48,9 +48,9 @@
       "count": 129,
       "stale": false,
       "error": null,
-      "durationMs": 3237,
-      "lastRun": "2026-12-25T06:15:42.833Z",
-      "lastSuccess": "2026-12-25T06:15:42.833Z",
+      "durationMs": 2541,
+      "lastRun": "2026-12-25T15:43:50.165Z",
+      "lastSuccess": "2026-12-25T15:43:50.165Z",
       "note": null
     },
     {
@@ -61,8 +61,8 @@
       "count": 746,
       "stale": true,
       "error": "sklep: HTTP 503 (<!DOCTYPE html><html lang=\"pl\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewpo); aukcje EFL: HTTP 503 https://aukcje.efl.com.pl/AuctionList/Carefleet/Osobowe",
-      "durationMs": 14438,
-      "lastRun": "2026-12-25T06:15:42.833Z",
+      "durationMs": 14604,
+      "lastRun": "2026-12-25T15:43:50.165Z",
       "lastSuccess": "2026-12-24T00:22:30.348Z",
       "note": "Sklep poleasingowe.carefleet.pl odpowiadał 503 („Trwają prace serwisowe”) podczas tworzenia scrapera – jego parser oparto na archiwalnych kopiach strony. Aukcje Carefleet są dodatkowo pobierane z aukcje.efl.com.pl."
     },
@@ -74,9 +74,9 @@
       "count": 27,
       "stale": false,
       "error": null,
-      "durationMs": 17803,
-      "lastRun": "2026-12-25T06:15:42.833Z",
-      "lastSuccess": "2026-12-25T06:15:42.833Z",
+      "durationMs": 19188,
+      "lastRun": "2026-12-25T15:43:50.165Z",
+      "lastSuccess": "2026-12-25T15:43:50.165Z",
       "note": null
     },
     {
@@ -87,8 +87,8 @@
       "count": 102,
       "stale": true,
       "error": "HTTP 503 https://aukcje.efl.com.pl/AuctionList/Pojazdy/Osobowe",
-      "durationMs": 13534,
-      "lastRun": "2026-12-25T06:15:42.833Z",
+      "durationMs": 13389,
+      "lastRun": "2026-12-25T15:43:50.165Z",
       "lastSuccess": "2026-12-24T00:22:30.348Z",
       "note": null
     },
@@ -100,9 +100,9 @@
       "count": 640,
       "stale": false,
       "error": null,
-      "durationMs": 15515,
-      "lastRun": "2026-12-25T06:15:42.833Z",
-      "lastSuccess": "2026-12-25T06:15:42.833Z",
+      "durationMs": 15408,
+      "lastRun": "2026-12-25T15:43:50.165Z",
+      "lastSuccess": "2026-12-25T15:43:50.165Z",
       "note": "Licytacje urzędów skarbowych (Ministerstwo Finansów)"
     },
     {
@@ -113,9 +113,9 @@
       "count": 189,
       "stale": false,
       "error": null,
-      "durationMs": 12514,
-      "lastRun": "2026-12-25T06:15:42.833Z",
-      "lastSuccess": "2026-12-25T06:15:42.833Z",
+      "durationMs": 11127,
+      "lastRun": "2026-12-25T15:43:50.165Z",
+      "lastSuccess": "2026-12-25T15:43:50.165Z",
       "note": null
     },
     {
@@ -126,9 +126,9 @@
       "count": 0,
       "stale": false,
       "error": null,
-      "durationMs": 2218,
-      "lastRun": "2026-12-25T06:15:42.833Z",
-      "lastSuccess": "2026-12-25T06:15:42.833Z",
+      "durationMs": 2483,
+      "lastRun": "2026-12-25T15:43:50.165Z",
+      "lastSuccess": "2026-12-25T15:43:50.165Z",
       "note": "FmLeasing.pl to portal o leasingu z tablicą ogłoszeń poleasingowych (nie prowadzi własnych aukcji). W ostatnim sprawdzeniu baza ogłoszeń była pusta – pozostała część sekcji „Poleasingowe” to linki do stron firm leasingowych."
     },
     {
@@ -136,12 +136,12 @@
       "name": "Leasy Group Aukcje",
       "url": "https://aukcje.leasygroup.pl/",
       "ok": true,
-      "count": 122,
+      "count": 108,
       "stale": false,
       "error": null,
-      "durationMs": 50438,
-      "lastRun": "2026-12-25T06:15:42.833Z",
-      "lastSuccess": "2026-12-25T06:15:42.833Z",
+      "durationMs": 43421,
+      "lastRun": "2026-12-25T15:43:50.165Z",
+      "lastSuccess": "2026-12-25T15:43:50.165Z",
       "note": "Serwer nie wysyła certyfikatu pośredniego TLS – scraper dociąga go automatycznie (AIA). Data zakończenia wyliczana z licznika „Do końca” (dokładność do minuty)."
     },
     {
@@ -152,9 +152,9 @@
       "count": 786,
       "stale": false,
       "error": null,
-      "durationMs": 10660,
-      "lastRun": "2026-12-25T06:15:42.833Z",
-      "lastSuccess": "2026-12-25T06:15:42.833Z",
+      "durationMs": 10703,
+      "lastRun": "2026-12-25T15:43:50.165Z",
+      "lastSuccess": "2026-12-25T15:43:50.165Z",
       "note": "Sprzedaż po stałej cenie (brutto) – samochody poleasingowe mLeasing."
     },
     {
@@ -165,9 +165,9 @@
       "count": 530,
       "stale": false,
       "error": null,
-      "durationMs": 10439,
-      "lastRun": "2026-12-25T06:15:42.833Z",
-      "lastSuccess": "2026-12-25T06:15:42.833Z",
+      "durationMs": 6267,
+      "lastRun": "2026-12-25T15:43:50.165Z",
+      "lastSuccess": "2026-12-25T15:43:50.165Z",
       "note": null
     },
     {
@@ -175,12 +175,12 @@
       "name": "PKO Leasing Aukcje",
       "url": "https://aukcje.pkoleasing.pl/",
       "ok": true,
-      "count": 111,
+      "count": 105,
       "stale": false,
       "error": null,
-      "durationMs": 3913,
-      "lastRun": "2026-12-25T06:15:42.833Z",
-      "lastSuccess": "2026-12-25T06:15:42.833Z",
+      "durationMs": 3618,
+      "lastRun": "2026-12-25T15:43:50.165Z",
+      "lastSuccess": "2026-12-25T15:43:50.165Z",
       "note": null
     },
     {
@@ -188,12 +188,12 @@
       "name": "Poleasingowe.pl",
       "url": "https://poleasingowe.pl/",
       "ok": true,
-      "count": 769,
+      "count": 763,
       "stale": false,
       "error": null,
-      "durationMs": 26268,
-      "lastRun": "2026-12-25T06:15:42.833Z",
-      "lastSuccess": "2026-12-25T06:15:42.833Z",
+      "durationMs": 22513,
+      "lastRun": "2026-12-25T15:43:50.165Z",
+      "lastSuccess": "2026-12-25T15:43:50.165Z",
       "note": null
     }
   ]
